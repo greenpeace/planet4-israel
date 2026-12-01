@@ -9,6 +9,7 @@
     "greenpeace/optimonk-gf-generator": "0.10.0",
     "greenpeace/planet4-performance-booster": "1.3.0",
     "greenpeace/gp-donation-gifts": "0.6.0",
-    "greenpeace/p4-conditional-blocks": "1.0.0"
+    "greenpeace/p4-conditional-blocks": "1.0.0",
+    "greenpeace/p4-quiz-arena": "1.0.3"
   }
 }

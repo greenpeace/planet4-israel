@@ -1,5 +1,6 @@
 {
   "require": {
+    "greenpeace/planet4-child-theme-israel": "dev-fix/hubspot-full-page-link",
     "greenpeace/timesuite": "0.1.25",
     "greenpeace/planet4-seo-internal-linker": "1.1.5",
     "greenpeace/planet4-scrollytelling": "1.12.0",
